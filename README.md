@@ -148,7 +148,5 @@ projeto-final-machine-learning/
 
 ## Autora
 
-Lilian Severino da Silva
-
 **Lilian Severino da Silva**  
 Projeto desenvolvido no programa **SCTEC Aperfeiçoar — Integração de IA com Dados** (SENAI/SC).
