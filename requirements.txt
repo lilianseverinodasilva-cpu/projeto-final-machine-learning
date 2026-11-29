@@ -2,4 +2,4 @@
 pandas>=2.2                    # limpeza e transformacao
 matplotlib>=3.7                   # visualizacao
 seaborn>=0.12.2                  # visualizacao
-
+sklearn>=1.3.2                   # machine learning
